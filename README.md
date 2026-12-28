@@ -6,9 +6,6 @@ Open a terminal inside a GitHub Actions job while it runs on [MoatCI](https://mo
 moatci ssh https://github.com/acme/web/actions/runs/1234567890
 ```
 
-> [!NOTE]
-> There is no release yet. The commands below work from the first release on.
-
 ## Install
 
 macOS and Linux, with Homebrew:
